@@ -223,6 +223,13 @@ img { vertical-align: top; }
 [data-role="acc"] { cursor: pointer; }
 [data-role="acc"] svg { transition: transform .2s ease; }
 [data-role="acc"][aria-expanded="true"] svg { transform: rotate(180deg); }
+/* accordion chevron (svg sits two siblings after its row) */
+[data-role="acc"] + * + svg {
+  transform-box: fill-box; transform-origin: center;
+  transition: rotate .2s ease;
+}
+[data-role="acc"][aria-expanded="true"] + * + svg { rotate: 180deg; }
+
 
 /* input fields inside the auth popup */
 .field-input {
