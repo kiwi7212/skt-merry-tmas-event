@@ -57,7 +57,6 @@ body {
   letter-spacing: -0.04em;
   line-height: 1.45;
   word-break: keep-all;
-  overflow-wrap: break-word;
   overflow-x: hidden;
 }
 body.is-locked { overflow: hidden; }
@@ -796,7 +795,7 @@ a { color: var(--blue); }
 }
 .acc__body > ul > li { margin-bottom: calc(var(--u) * 8); }
 .acc__body ul ul { padding-left: calc(var(--u) * 16); margin-top: calc(var(--u) * 4); }
-.acc__body a { text-decoration: underline; }
+.acc__body a { text-decoration: underline; overflow-wrap: anywhere; }
 
 /* footer ------------------------------------------------------------------ */
 .footer {
