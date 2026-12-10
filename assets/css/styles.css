@@ -1024,6 +1024,8 @@ dialog::backdrop { background: rgba(21, 27, 45, .8); }
   box-shadow: 0 calc(var(--u) * 10) calc(var(--u) * 26) rgba(30, 48, 94, .12);
 }
 .polaroid img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.polaroid img.is-fade { animation: photoFade .45s ease; }
+@keyframes photoFade { from { opacity: .25; transform: scale(1.02); } to { opacity: 1; transform: none; } }
 .polaroid figcaption {
   padding: calc(var(--u) * 26) 0 calc(var(--u) * 22);
   font-size: calc(var(--f) * 35);

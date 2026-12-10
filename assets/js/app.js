@@ -237,7 +237,13 @@
     M2.idx = idx;
     var data = M2_DATA[idx] || M2_DATA[0];
     var photo = $('#m2b-photo');
-    if (photo) { photo.src = data.before; photo.alt = data.caption + ' 사진'; }
+    if (photo) {
+      photo.src = data.before;
+      photo.alt = data.caption + ' 사진';
+      photo.classList.remove('is-fade');
+      void photo.offsetWidth;
+      photo.classList.add('is-fade');
+    }
     var cap = $('#m2b-caption');
     if (cap) cap.textContent = data.caption;
     closeDialog($('#dlg-m2'));
@@ -247,7 +253,13 @@
   function makePhoto() {
     var data = M2_DATA[M2.idx || 0];
     var photo = $('#m2c-photo');
-    if (photo) { photo.src = data.after; photo.alt = '포토 어시스트로 만든 ' + data.caption; }
+    if (photo) {
+      photo.src = data.after;
+      photo.alt = '포토 어시스트로 만든 ' + data.caption;
+      photo.classList.remove('is-fade');
+      void photo.offsetWidth;
+      photo.classList.add('is-fade');
+    }
     var cap = $('#m2c-caption');
     if (cap) cap.textContent = data.caption;
     closeDialog($('#dlg-m2b'));
