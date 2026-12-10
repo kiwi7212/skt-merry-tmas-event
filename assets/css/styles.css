@@ -709,7 +709,6 @@ a { color: var(--blue); }
 }
 @keyframes dotPulse { 0%, 100% { opacity: .45; } 50% { opacity: .8; } }
 .stage .btn { margin-top: calc(var(--u) * 44); width: min(100%, calc(var(--u) * 740)); }
-.stage.is-done .btn { display: none; }
 
 /* share ------------------------------------------------------------------- */
 .share {

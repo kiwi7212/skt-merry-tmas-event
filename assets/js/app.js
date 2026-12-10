@@ -428,7 +428,8 @@
     setupReveal();
     snowfall();
 
-    API.getState().then(function (s) {
+    var load = /[?&]reset=1(&|$)/.test(location.search) && API.reset ? API.reset().then(API.getState) : API.getState();
+    load.then(function (s) {
       state = s;
       state.clover.found = (state.clover.found || []).map(Number);
       syncUI();
