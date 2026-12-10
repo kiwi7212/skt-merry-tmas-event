@@ -15,9 +15,15 @@
 <link rel="apple-touch-icon" href="assets/img/clover_four.webp">
 <link rel="preload" href="assets/fonts/NanumSquareNeo-cBd.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hakgyoansim-edge.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261210f">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261210g">
 </head>
 <body>
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
+  <symbol id="ic-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="ic-share" viewBox="0 0 24 24"><path d="M12 3v12m0-12 4.5 4.5M12 3 7.5 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a1.6 1.6 0 0 0 1.6 1.6h10.8A1.6 1.6 0 0 0 19 19v-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="ic-link" viewBox="0 0 24 24"><path d="M10 13.5a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 0 0-5.7-5.7L11.5 6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 0 0 5.7 5.7l1.1-1.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+</svg>
 <header class="hero" id="hero">
   <canvas id="snow" aria-hidden="true"></canvas>
   <div class="hero__backdrop" aria-hidden="true">
@@ -29,14 +35,14 @@
   <img class="hero__flake hero__flake--b" src="assets/img/snowflake.webp" alt="" aria-hidden="true">
 
   <div class="hero__bar">
-    <img class="hero__logo" src="assets/img/logo-skt-samsung.svg?v=20261210f" alt="SK telecom × SAMSUNG">
+    <img class="hero__logo" src="assets/img/logo-skt-samsung.svg?v=20261210g" alt="SK telecom × SAMSUNG">
     <button type="button" class="iconbtn iconbtn--share" id="share-top" aria-label="공유하기">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0-12 4.5 4.5M12 3 7.5 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12v7a1.6 1.6 0 0 0 1.6 1.6h10.8A1.6 1.6 0 0 0 19 19v-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg aria-hidden="true" focusable="false"><use href="#ic-share"></use></svg>
     </button>
   </div>
 
   <div class="hero__copy">
-    <h1 class="hero__title"><img src="assets/img/wordmark.svg?v=20261210f" alt="Merry T-mas!"></h1>
+    <h1 class="hero__title"><img src="assets/img/wordmark.svg?v=20261210g" alt="Merry T-mas!"></h1>
     <p class="hero__tagline">갤럭시와 함께 찾아온 행운</p>
   </div>
 </header>
@@ -212,7 +218,7 @@
         <img src="assets/img/kakao_logo_ai_카카오_로고_통합파일-10.webp" alt="" aria-hidden="true" width="76" height="76">
       </button>
       <button type="button" class="sharebtn sharebtn--link" id="share-copy" aria-label="링크 복사">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13.5a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 0 0-5.7-5.7L11.5 6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 0 0 5.7 5.7l1.1-1.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <svg aria-hidden="true" focusable="false"><use href="#ic-link"></use></svg>
       </button>
     </div>
     <div class="share__scene" aria-hidden="true">
@@ -228,7 +234,7 @@
 
     <details class="acc">
       <summary class="acc__head">이벤트 유의 사항
-        <svg class="acc__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="acc__chev" aria-hidden="true" focusable="false"><use href="#ic-chev"></use></svg>
       </summary>
       <div class="acc__body">
         <ul>
@@ -263,7 +269,7 @@
 
     <details class="acc">
       <summary class="acc__head">당첨자 발표 일정
-        <svg class="acc__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="acc__chev" aria-hidden="true" focusable="false"><use href="#ic-chev"></use></svg>
       </summary>
       <div class="acc__body">
         <ul>
@@ -290,7 +296,7 @@
 
     <details class="acc">
       <summary class="acc__head">이벤트 참여 안내
-        <svg class="acc__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="acc__chev" aria-hidden="true" focusable="false"><use href="#ic-chev"></use></svg>
       </summary>
       <div class="acc__body">
         <ul>
@@ -331,7 +337,7 @@
 
     <details class="acc">
       <summary class="acc__head">경품 관련 유의 사항
-        <svg class="acc__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="acc__chev" aria-hidden="true" focusable="false"><use href="#ic-chev"></use></svg>
       </summary>
       <div class="acc__body">
         <ul>
@@ -383,7 +389,7 @@
 
     <details class="acc">
       <summary class="acc__head">이벤트 운영사무국
-        <svg class="acc__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="acc__chev" aria-hidden="true" focusable="false"><use href="#ic-chev"></use></svg>
       </summary>
       <div class="acc__body">
         <ul>
@@ -405,9 +411,9 @@
 <dialog class="modal modal--auth" id="dlg-auth" aria-labelledby="auth-title">
   <form class="sheet" id="auth-form" novalidate>
     <button type="button" class="iconbtn iconbtn--close" data-close aria-label="닫기">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg aria-hidden="true" focusable="false"><use href="#ic-close"></use></svg>
     </button>
-    <img class="sheet__logo" src="assets/img/logo-skt-samsung.svg?v=20261210f" alt="SK telecom × SAMSUNG">
+    <img class="sheet__logo" src="assets/img/logo-skt-samsung.svg?v=20261210g" alt="SK telecom × SAMSUNG">
     <h2 class="sheet__title" id="auth-title">참여자 정보 입력</h2>
 
     <div class="field">
@@ -439,7 +445,7 @@
 <dialog class="modal modal--m1done" id="dlg-m1done" aria-labelledby="m1done-title">
   <div class="sheet">
     <button type="button" class="iconbtn iconbtn--close" data-close aria-label="닫기">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg aria-hidden="true" focusable="false"><use href="#ic-close"></use></svg>
     </button>
     <h2 class="sheet__title" id="m1done-title">선물을 모두 찾았어요!</h2>
 
@@ -467,10 +473,10 @@
 <dialog class="modal modal--done" id="dlg-done" aria-labelledby="done-title">
   <div class="sheet sheet--done">
     <button type="button" class="iconbtn iconbtn--close" data-close aria-label="닫기">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg aria-hidden="true" focusable="false"><use href="#ic-close"></use></svg>
     </button>
     <p class="sheet__kicker">갤럭시와 함께 찾아온 행운</p>
-    <img class="sheet__wordmark" src="assets/img/wordmark-navy.svg?v=20261210f" alt="Merry T-mas!">
+    <img class="sheet__wordmark" src="assets/img/wordmark-navy.svg?v=20261210g" alt="Merry T-mas!">
     <h2 class="sheet__title" id="done-title">럭키 드로우 응모 완료</h2>
 
     <div class="done__art">
@@ -488,7 +494,7 @@
 <dialog class="modal modal--m2" id="dlg-m2" aria-labelledby="m2-title">
   <div class="m2">
     <button type="button" class="iconbtn iconbtn--close iconbtn--dark" data-close aria-label="닫기">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg aria-hidden="true" focusable="false"><use href="#ic-close"></use></svg>
     </button>
     <p class="tag tag--black">미션 2</p>
     <h2 class="display display--blue" id="m2-title">2027년 나의 모습 만들기</h2>
@@ -524,7 +530,7 @@
 <dialog class="modal modal--m2" id="dlg-m2b" aria-labelledby="m2b-title">
   <div class="m2">
     <button type="button" class="iconbtn iconbtn--close iconbtn--dark" data-close aria-label="닫기">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg aria-hidden="true" focusable="false"><use href="#ic-close"></use></svg>
     </button>
     <p class="tag tag--black">미션 2</p>
     <h2 class="display display--blue" id="m2b-title">2027년 나의 모습 만들기</h2>
@@ -548,7 +554,7 @@
 <dialog class="modal modal--m2" id="dlg-m2c" aria-labelledby="m2c-title">
   <div class="m2">
     <button type="button" class="iconbtn iconbtn--close iconbtn--dark" data-close aria-label="닫기">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg aria-hidden="true" focusable="false"><use href="#ic-close"></use></svg>
     </button>
     <p class="tag tag--black">미션 2</p>
     <h2 class="display display--blue" id="m2c-title">2027년 나의 모습 만들기</h2>
@@ -568,7 +574,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/js/api.js?v=20261210f"></script>
-<script src="assets/js/app.js?v=20261210f"></script>
+<script src="assets/js/api.js?v=20261210g"></script>
+<script src="assets/js/app.js?v=20261210g"></script>
 </body>
 </html>
