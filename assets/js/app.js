@@ -83,7 +83,7 @@
     $$('[data-role="clover"]').forEach(function (el) {
       var idx = Number(el.getAttribute('data-clover'));
       el.classList.toggle('is-found', state.clover.found.indexOf(idx) !== -1);
-      if (state.clover.found.indexOf(idx) !== -1) addRing(el, true);
+      if (state.clover.found.indexOf(idx) !== -1) { addGlow(el, true); addRing(el, true); }
     });
     var hint = $('.hint-chip');
     if (hint) hint.classList.toggle('is-on', lit && state.clover.found.length === 0);
@@ -109,6 +109,19 @@
       el.appendChild(d);
     }
     cta.parentNode.appendChild(el);
+  }
+
+  function addGlow(cloverEl, instant) {
+    if (cloverEl.querySelector('.glow')) return;
+    var g = document.createElement('span');
+    g.className = 'glow';
+    g.style.left = '-32%';
+    g.style.top = '-32%';
+    g.style.width = '164%';
+    g.style.height = '164%';
+    cloverEl.insertBefore(g, cloverEl.firstChild);
+    if (instant) g.classList.add('is-on');
+    else requestAnimationFrame(function () { g.classList.add('is-on'); });
   }
 
   function addRing(cloverEl, instant) {
@@ -151,6 +164,7 @@
     if (state.clover.found.indexOf(idx) !== -1 || state.clover.completed) return;
     state.clover.found.push(idx);
     state.clover.found.sort();
+    addGlow(el);
     addRing(el);
     sparkleAt(el);
     el.classList.add('is-found');

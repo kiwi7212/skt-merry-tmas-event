@@ -27,6 +27,7 @@ img { vertical-align: top; }
 [data-role] > div, [data-role] > svg, [data-role] > span { pointer-events: none; }
 [data-role="clover"] { cursor: pointer; }
 [data-role="dim"] { pointer-events: none; }
+#landing [data-role="dim"], .stage [data-role="dim"] { pointer-events: none; }
 
 #app { max-width: 840px; margin: 0 auto; position: relative; background: #cad6f7; overflow: hidden; }
 .stage { position: relative; width: calc(var(--u) * 840); height: calc(var(--u) * 7819); margin: 0 auto; overflow: hidden; }
@@ -123,10 +124,11 @@ img { vertical-align: top; }
   border-radius: 50%;
   background: radial-gradient(circle, rgba(255,255,255,.95) 0%, rgba(214,255,214,.55) 42%, rgba(255,255,255,0) 70%);
   opacity: 0;
-  transition: opacity .7s ease;
+  transition: opacity .6s ease-out;
   mix-blend-mode: screen;
 }
-.glow.is-on { opacity: 1; }
+.glow.is-on { opacity: 1; animation: mission01-glow-in .6s ease-out; }
+@keyframes mission01-glow-in { from { opacity: 0; } to { opacity: 1; } }
 
 /* progress dots */
 .clover-step {
@@ -241,6 +243,7 @@ img { vertical-align: top; }
 @media (prefers-reduced-motion: reduce) {
   [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
   .snow { display: none; }
-  .clover.is-found, .spark { animation: none !important; }
+  .clover.is-found, .spark, .glow.is-on { animation: none !important; }
+  .glow { display: none; }
   * { transition-duration: .01ms !important; }
 }
