@@ -20,12 +20,9 @@ assets/
   img/                  # .fig 내장 이미지 39종 (webp 변환)
   fonts/                # NanumSquareNeo, 학교안심 엣지 (셀프호스팅)
 API_SPEC.md             # 지윤석 본부장님 백엔드 연동 규격
-build/                  # Figma 파서·생성기 (재빌드용)
-  gen.py                # .fig → HTML/CSS 렌더러 (Kiwi 디코드, 벡터 패스, 클립, 그라디언트)
-  build.py              # index.html 조립 + 마커(인터랙션 훅)
-  app.css.tpl           # 스타일 원본
-  template.html         # 페이지 템플릿
 ```
+
+Figma 파서·생성기(`gen.py`, `build.py`, `template.html`)는 로컬 작업 폴더에만 두고 저장소에는 올리지 않습니다(빌드 산출물만 배포).
 
 ## 구현된 화면 / 기능
 
@@ -59,4 +56,4 @@ python3 gen.py          # .fig 이미지 → assets/img (webp)
 python3 build.py        # index.html 생성
 ```
 
-`gen.py`는 `../../skt-figma/{schema.raw,nodes.raw,images}` 를 읽습니다.
+`gen.py`는 `../../skt-figma/{schema.raw,nodes.raw,images}` 를 읽습니다. (로컬 전용, `build/`는 저장소에서 제외)

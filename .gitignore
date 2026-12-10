@@ -2,4 +2,8 @@ _test.html
 _logo.html
 _f_*.html
 shots/
+build/
+tools/
 __pycache__/
+*.pyc
+.DS_Store
