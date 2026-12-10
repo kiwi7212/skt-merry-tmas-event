@@ -864,7 +864,7 @@ dialog::backdrop { background: rgba(21, 27, 45, .8); }
   margin-top: calc(var(--u) * 18);
   text-align: left;
 }
-.field label { flex: 0 0 calc(var(--u) * 128); font-family: Pretendard, sans-serif; font-size: calc(var(--f) * 26); font-weight: 600; color: #242424; }
+.field label { flex: 0 0 auto; min-width: calc(var(--u) * 118); white-space: nowrap; font-family: Pretendard, sans-serif; font-size: calc(var(--f) * 26); font-weight: 600; color: #242424; }
 .field input {
   flex: 1 1 auto;
   min-width: 0;
@@ -1079,6 +1079,11 @@ dialog::backdrop { background: rgba(21, 27, 45, .8); }
 /* reveal ------------------------------------------------------------------ */
 .reveal { opacity: 0; transform: translateY(calc(var(--u) * 26)); }
 .reveal.is-in { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s ease; }
+
+@media print {
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .hero { min-height: 0; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }

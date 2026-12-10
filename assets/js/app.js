@@ -375,8 +375,13 @@
           io.unobserve(entry.target);
         }
       });
-    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
+    }, { rootMargin: '120px 0px -8% 0px', threshold: 0.04 });
     targets.forEach(function (el) { io.observe(el); });
+
+    // 인쇄·캡처처럼 스크롤이 없는 상황에서도 내용이 보이도록
+    window.addEventListener('beforeprint', function () {
+      targets.forEach(function (el) { el.classList.add('is-in'); });
+    });
   }
 
   /* ---------------------------------------------------------------- boot */
